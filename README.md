@@ -14,9 +14,6 @@ I’m a Software Engineering student at Victoria University in Kampala. I build 
 
 ## Security and applied AI
 
-- **API security.** I use the OWASP API Security Top 10 to guide testing on my own APIs. On Budini, I check role-based access, object-level permissions, and which fields an account can update.
-- **AI red teaming.** I study prompt injection and document how assistants respond to conflicting instructions. I’m also building **ACE AI**, a tool that turns short briefs into structured prompts.
-
-I work with **Python, Django REST Framework, PostgreSQL, TypeScript, and React Native**. I use Supabase, Render, and GitHub Actions in my projects.
-
-Open to software engineering internships and project work.
+· **API Penetration Testing**: Conducted a comprehensive security audit on a live production Django REST environment (Budini). Executed targeted attacks for **BOLA/IDOR**, **BFLA**, and Mass **Assignment**. Successfully hardened JWT authentication and validated strict Role-Based Access Control (RBAC).
+· **AI Red Teaming**: Performed advanced Indirect Prompt Injection and Context Smuggling attacks against enterprise LLM chatbots. Mapped system defenses, executed Base64 obfuscation, and documented enterprise guardrail mechanisms.
+· **Applied AI**: Building ACE AI, a tool that transforms short briefs into structured, optimized prompts.
